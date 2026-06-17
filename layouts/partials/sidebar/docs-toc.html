@@ -1,0 +1,6 @@
+{{ if and (ne .Params.toc false) (ne .TableOfContents "<nav id=\"TableOfContents\"></nav>") -}}
+  <div class="page-links no-print">
+    <h3>目录</h3>
+    {{ .TableOfContents }}
+  </div>
+{{ end -}}

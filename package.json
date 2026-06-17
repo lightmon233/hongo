@@ -1,0 +1,43 @@
+{
+  "name": "hongo",
+  "description": "告你日语 - Hugo主题（基于Doks）",
+  "version": "1.0.0",
+  "author": "lightmon233",
+  "browserslist": [
+    "defaults"
+  ],
+  "repository": "https://github.com/lightmon233/hongo",
+  "license": "MIT",
+  "scripts": {
+    "build:assets": "npm run build:scss && npm run build:js",
+    "build:scss": "postcss assets/scss/app.scss --output assets/css/app.css",
+    "build:js": "babel assets/js --out-dir assets/js-compiled",
+    "lint": "npm run -s lint:scripts && npm run -s lint:styles",
+    "lint:scripts": "eslint assets/js",
+    "lint:styles": "stylelint \"assets/scss/**/*.{css,sass,scss,sss,less}\""
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.18",
+    "@babel/core": "^7.18",
+    "@babel/preset-env": "^7.19",
+    "@fullhuman/postcss-purgecss": "^4.1",
+    "autoprefixer": "^10.4",
+    "bootstrap": "^5.1",
+    "eslint": "^8.25",
+    "postcss": "^8.4",
+    "postcss-cli": "^10.0",
+    "purgecss-whitelister": "^2.4",
+    "shx": "^0.3.4",
+    "stylelint": "^14.3",
+    "stylelint-config-standard-scss": "^5.0"
+  },
+  "dependencies": {
+    "clipboard": "^2.0",
+    "flexsearch": "^0.7.21",
+    "highlight.js": "^11.6",
+    "instant.page": "^5.1",
+    "katex": "^0.16",
+    "lazysizes": "^5.3",
+    "mermaid": "^9.1"
+  }
+}

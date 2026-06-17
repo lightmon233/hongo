@@ -1,0 +1,109 @@
+# Meta Data for SEO
+
+## Homepage
+title = "告你日语"
+titleSeparator = "-"
+titleAddition = "告诉你我的日语学习笔记"
+description = "告你日语是一个用来分享日语学习笔记的平台，也可以发一些学习经历和故事跟大家分享。"
+
+## Documentation
+# docsVersion = "0.3"
+
+## Open Graph
+images = ["doks.png"]
+ogLocale = "en_US"
+domainTLD = "tellyou-nihongo.netlify.app"
+titleHome = "告你日语"
+
+## Twitter Cards
+#twitterSite = "@getdoks"
+#twitterCreator = "@henkverlinde"
+
+## JSON-LD
+# schemaType = "Person"
+schemaType = "Organization"
+schemaName = "告你日语"
+schemaAuthor = "lightmon"
+#schemaAuthorTwitter = "https://twitter.com/henkverlinde"
+#schemaAuthorLinkedIn = "https://www.linkedin.com/in/henkverlinde/"
+schemaAuthorGitHub = "https://github.com/lightmon233"
+schemaLocale = "zh-CN"
+schemaLogo = "android-chrome-512x512.png"
+schemaLogoWidth = 512
+schemaLogoHeight = 512
+schemaImage = "doks.png"
+schemaImageWidth = 1280
+schemaImageHeight = 640
+#schemaTwitter = "https://twitter.com/getdoks"
+#schemaLinkedIn = ""
+schemaGitHub = "https://github.com/lightmon233/tellyou-nihongo"
+schemaSection = "blog"
+
+## Sitelinks Search Box
+siteLinksSearchBox = false
+
+## Chrome Browser
+themeColor = "#fff"
+
+# Images
+quality = 100
+bgColor = "#fff"
+responsive = false
+landscapePhotoWidths = [900, 500]
+portraitPhotoWidths = [800, 500]
+lqipWidth = "100x"
+smallLimit = "1919"
+
+# Footer
+footer = "Powered by <a class=\"text-muted\" href=\"https://www.netlify.com/\">Netlify</a>, <a class=\"text-muted\" href=\"https://gohugo.io/\">Hugo</a>, and <a class=\"text-muted\" href=\"https://getdoks.org/\">Doks</a>"
+
+# Feed
+copyRight = "Copyleft (c) 2022"
+
+# Alert
+alert = false
+alertDismissable = true
+# alertText = "Introducing the Doks child theme, several DX + UX updates, and more! <a class=\"alert-link stretched-link\" href=\"https://getdoks.org/blog/doks-v0.2/\" target=\"_blank\" rel=\"noopener\">Check out Doks v0.2</a>"
+alertText = "Introducing the Doks child theme, several DX + UX updates, and more! <a class=\"alert-link stretched-link\" href=\"https://getdoks.org/blog/doks-v0.2/\">Check out Doks v0.2</a>"
+
+# Edit Page
+# repoHost [Github | Gitea | GitLab | Bitbucket | BitbucketServer ] is used for building the edit link based on git hoster
+repoHost = "GitHub"
+#repoHost = "Gitea"
+docsRepo = "https://github.com/lightmon233/tellyou-nihongo"
+docsRepoBranch = "renew"
+docsRepoSubPath = ""
+editPage = true
+lastMod = true
+
+[options]
+  lazySizes = true
+  clipBoard = true
+  instantPage = true
+  flexSearch = false
+  darkMode = true
+  bootStrapJs = true
+  breadCrumb = true
+  highLight = false
+  kaTex = false
+  multilingualMode = false
+  docsVersioning = false
+  fullWidth = false
+  translate = true
+
+[voice]
+  enabled = true
+  speaker = ""
+  pitch = 1
+  rate = 1
+
+[menu]
+  [menu.section]
+    auto = true
+    collapsibleSidebar = true
+
+[comments]
+  [comments.waline]
+    enabled = true
+    serverUrl = "https://waline-one-tawny.vercel.app/"
+    pageSize = 15

@@ -1,0 +1,11 @@
+node_modules
+public
+/resources
+.netlify
+.hugo_build.lock
+.idea
+t1.svg
+t.css
+t.sh
+t2.svg
+**/.obsidian/
