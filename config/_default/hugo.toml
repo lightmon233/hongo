@@ -70,23 +70,3 @@ rel  = "sitemap"
 [minify.tdewolff.html]
   keepWhitespace = false
 
-[module]
-  [module.hugoVersion]
-    extended = true
-    min = "0.161.1"
-    max = ""
-  [[module.mounts]]
-    source = "assets"
-    target = "assets"
-  [[module.mounts]]
-    source = "static"
-    target = "static"
-  [[module.mounts]]
-    source = "node_modules/flexsearch"
-    target = "assets/js/vendor/flexsearch"
-  [[module.mounts]]
-    source = "node_modules/katex"
-    target = "assets/js/vendor/katex"
-  [[module.mounts]]
-    source = "node_modules/mermaid"
-    target = "assets/js/vendor/mermaid"
