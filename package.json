@@ -36,7 +36,7 @@
     "flexsearch": "^0.7.21",
     "highlight.js": "^11.6",
     "instant.page": "^5.1",
-    "katex": "^0.16",
+    "katex": "^0.17",
     "lazysizes": "^5.3",
     "mermaid": "^9.1"
   }
